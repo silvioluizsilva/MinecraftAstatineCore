@@ -32,7 +32,7 @@ final class ConsumerMigrationRunnerTest {
 
         assertThrows(
                 MigrationException.class,
-                () -> runner.migrate(mock(Connection.class), "pluginexample", List.of(migration))
+                () -> runner.migrate(mock(Connection.class), "astexample", List.of(migration))
         );
     }
 
@@ -41,12 +41,12 @@ final class ConsumerMigrationRunnerTest {
         ConsumerMigrationRunner runner = new ConsumerMigrationRunner(
                 new PluginLogger(mock(Logger.class), new LoggingConfig(false, false))
         );
-        DatabaseMigration first = new DatabaseMigration(2, "Second", "CREATE TABLE pluginexample_second (id INT)");
-        DatabaseMigration older = new DatabaseMigration(1, "First", "CREATE TABLE pluginexample_first (id INT)");
+        DatabaseMigration first = new DatabaseMigration(2, "Second", "CREATE TABLE astexample_second (id INT)");
+        DatabaseMigration older = new DatabaseMigration(1, "First", "CREATE TABLE astexample_first (id INT)");
 
         assertThrows(
                 MigrationException.class,
-                () -> runner.migrate(mock(Connection.class), "pluginexample", List.of(first, older))
+                () -> runner.migrate(mock(Connection.class), "astexample", List.of(first, older))
         );
     }
 
@@ -56,7 +56,7 @@ final class ConsumerMigrationRunnerTest {
                 new PluginLogger(mock(Logger.class), new LoggingConfig(false, false))
         );
         DatabaseMigration migration = new DatabaseMigration(1, "Valid", """
-                CREATE TABLE pluginexample_players (
+                CREATE TABLE astexample_players (
                     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
                 )
                 """);
@@ -71,7 +71,7 @@ final class ConsumerMigrationRunnerTest {
         org.mockito.Mockito.when(lockResult.next()).thenReturn(true, true, false);
         org.mockito.Mockito.when(lockResult.getInt(1)).thenReturn(1);
 
-        assertDoesNotThrow(() -> runner.migrate(connection, "pluginexample", List.of(migration)));
+        assertDoesNotThrow(() -> runner.migrate(connection, "astexample", List.of(migration)));
         org.mockito.Mockito.verify(connection, org.mockito.Mockito.atLeastOnce()).createStatement();
     }
 }

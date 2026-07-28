@@ -18,13 +18,13 @@ final class DefaultDatabaseAccessThreadTest {
     void shouldRejectConsumerMigrationsOnThePrimaryThread() {
         PluginContext context = mock(PluginContext.class);
         Plugin owner = mock(Plugin.class);
-        when(owner.getName()).thenReturn("PluginExample");
+        when(owner.getName()).thenReturn("AstExample");
         DefaultDatabaseAccess access = new DefaultDatabaseAccess(
                 context, owner, new ConsumerTransactionLimiter(1), () -> true
         );
 
         assertThrows(DatabaseException.class, () -> access.migrate(List.of(
-                new DatabaseMigration(1, "Initial", "CREATE TABLE pluginexample_visits (id INT)")
+                new DatabaseMigration(1, "Initial", "CREATE TABLE astexample_visits (id INT)")
         )));
     }
 }

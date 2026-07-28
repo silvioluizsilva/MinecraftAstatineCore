@@ -39,7 +39,7 @@ O artefato é criado em:
 target/astatinecore-0.1.1.jar
 ```
 
-Para construir AstatineCore e PluginExample juntos, execute `mvn verify` na pasta `Codigo-Fonte`.
+Para construir AstatineCore e AstExample juntos, execute `mvn verify` na pasta `Codigo-Fonte`.
 
 ## Instalação no Paper
 

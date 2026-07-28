@@ -91,9 +91,6 @@
                 <groupId>org.owasp</groupId>
                 <artifactId>dependency-check-maven</artifactId>
                 <configuration>
-                    <suppressionFiles>
-                        <suppressionFile>${project.basedir}/config/dependency-check/suppressions.xml</suppressionFile>
-                    </suppressionFiles>
                 </configuration>
             </plugin>
             <plugin>
