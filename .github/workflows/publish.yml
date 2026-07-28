@@ -27,7 +27,7 @@ jobs:
         run: mvn --batch-mode --file build-parent/pom.xml deploy
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Publish PluginBase
+      - name: Publish AstatineCore
         run: mvn --batch-mode deploy
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

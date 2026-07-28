@@ -1,4 +1,4 @@
-# Contribuindo com o PluginBase
+# Contribuindo com o AstatineCore
 
 ## Requisitos
 

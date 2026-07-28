@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory = $false)]
-    [string]$JarPath = "target/pluginbase-0.0.1.jar"
+    [string]$JarPath = "target/astatinecore-0.1.1.jar"
 )
 
 $ErrorActionPreference = "Stop"
@@ -10,9 +10,9 @@ $archive = [System.IO.Compression.ZipFile]::OpenRead($resolved)
 try {
     $names = @($archive.Entries | ForEach-Object FullName)
     $required = @(
-        "br/net/silvioluizsilva/pluginbase/api/PluginBaseApi.class",
-        "br/net/silvioluizsilva/pluginbase/api/DatabaseHealth.class",
-        "br/net/silvioluizsilva/pluginbase/libs/mysql/cj/jdbc/Driver.class",
+        "br/net/silvioluizsilva/astatinecore/api/AstatineCoreApi.class",
+        "br/net/silvioluizsilva/astatinecore/api/DatabaseHealth.class",
+        "br/net/silvioluizsilva/astatinecore/libs/mysql/cj/jdbc/Driver.class",
         "META-INF/services/java.sql.Driver",
         "plugin.yml"
     )
@@ -34,7 +34,7 @@ try {
     } finally {
         $reader.Dispose()
     }
-    if ($driver -ne "br.net.silvioluizsilva.pluginbase.libs.mysql.cj.jdbc.Driver") {
+    if ($driver -ne "br.net.silvioluizsilva.astatinecore.libs.mysql.cj.jdbc.Driver") {
         throw "Descritor JDBC inválido: $driver"
     }
     Write-Output "JAR validado: $resolved"

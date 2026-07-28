@@ -6,17 +6,17 @@
 
     <parent>
         <groupId>br.net.silvioluizsilva</groupId>
-        <artifactId>pluginbase-build-parent</artifactId>
-        <version>0.0.1</version>
+        <artifactId>astatinecore-build-parent</artifactId>
+        <version>0.1.1</version>
         <relativePath>build-parent/pom.xml</relativePath>
     </parent>
 
-    <artifactId>pluginbase</artifactId>
+    <artifactId>astatinecore</artifactId>
     <packaging>jar</packaging>
 
-    <name>PluginBase</name>
+    <name>AstatineCore</name>
     <description>Base profissional para plugins Paper.</description>
-    <url>https://github.com/silvioluizsilva/MinecraftPluginBase</url>
+    <url>https://github.com/silvioluizsilva/AstatineCore</url>
 
     <licenses>
         <license>
@@ -144,9 +144,9 @@
                                 </filter>
                             </filters>
                             <relocations>
-                                <relocation><pattern>com.zaxxer.hikari</pattern><shadedPattern>br.net.silvioluizsilva.pluginbase.libs.hikari</shadedPattern></relocation>
-                                <relocation><pattern>com.mysql</pattern><shadedPattern>br.net.silvioluizsilva.pluginbase.libs.mysql</shadedPattern></relocation>
-                                <relocation><pattern>com.google.protobuf</pattern><shadedPattern>br.net.silvioluizsilva.pluginbase.libs.protobuf</shadedPattern></relocation>
+                                <relocation><pattern>com.zaxxer.hikari</pattern><shadedPattern>br.net.silvioluizsilva.astatinecore.libs.hikari</shadedPattern></relocation>
+                                <relocation><pattern>com.mysql</pattern><shadedPattern>br.net.silvioluizsilva.astatinecore.libs.mysql</shadedPattern></relocation>
+                                <relocation><pattern>com.google.protobuf</pattern><shadedPattern>br.net.silvioluizsilva.astatinecore.libs.protobuf</shadedPattern></relocation>
                             </relocations>
                             <transformers><transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/></transformers>
                         </configuration>
@@ -164,7 +164,7 @@
                         <goals><goal>java</goal></goals>
                         <configuration>
                             <classpathScope>test</classpathScope>
-                            <mainClass>br.net.silvioluizsilva.pluginbase.build.ShadedJarVerifier</mainClass>
+                            <mainClass>br.net.silvioluizsilva.astatinecore.build.ShadedJarVerifier</mainClass>
                             <arguments>
                                 <argument>${project.build.directory}/${project.build.finalName}.jar</argument>
                             </arguments>

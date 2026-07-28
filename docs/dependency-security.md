@@ -1,6 +1,6 @@
 # Verificação de vulnerabilidades
 
-O build Maven executa o OWASP Dependency-Check na fase `verify` para cada módulo que herda o `pluginbase-build-parent`.
+O build Maven executa o OWASP Dependency-Check na fase `verify` para cada módulo que herda o `astatinecore-build-parent`.
 
 ## Política
 

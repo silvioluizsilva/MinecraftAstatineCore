@@ -6,8 +6,8 @@ database:
   enabled: false
   host: 127.0.0.1
   port: 3306
-  name: pluginbase
-  username: pluginbase
+  name: astatinecore
+  username: astatinecore
   password: change-me
   parameters: useUnicode=true&characterEncoding=UTF-8&useSSL=true&serverTimezone=UTC
   degraded-mode: true

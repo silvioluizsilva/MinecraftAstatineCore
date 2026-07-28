@@ -5,18 +5,18 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>br.net.silvioluizsilva</groupId>
-    <artifactId>pluginbase-build-parent</artifactId>
-    <version>0.0.1</version>
+    <artifactId>astatinecore-build-parent</artifactId>
+    <version>0.1.1</version>
     <packaging>pom</packaging>
 
-    <name>PluginBase Build Parent</name>
+    <name>AstatineCore Build Parent</name>
     <description>Regras de build e qualidade compartilhadas pelos plugins Astatine.</description>
 
     <distributionManagement>
         <repository>
             <id>github</id>
-            <name>GitHub Packages - MinecraftPluginBase</name>
-            <url>https://maven.pkg.github.com/silvioluizsilva/MinecraftPluginBase</url>
+            <name>GitHub Packages - AstatineCore</name>
+            <url>https://maven.pkg.github.com/silvioluizsilva/AstatineCore</url>
         </repository>
     </distributionManagement>
 

@@ -2,7 +2,7 @@
 
 ## Segredos
 
-- Nunca versione `plugins/PluginBase/config.yml` com credenciais reais.
+- Nunca versione `plugins/AstatineCore/config.yml` com credenciais reais.
 - Use uma senha exclusiva, longa e rotacionável para cada ambiente.
 - Restrinja o usuário ao banco do plugin e aos privilégios estritamente necessários; não use contas administrativas.
 - Guarde cópias de produção em cofre de segredos ou variável protegida do painel de hospedagem. Ao gerar o `config.yml`, limite permissões de leitura ao operador do servidor.

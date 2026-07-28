@@ -1,9 +1,9 @@
-prefix: "<gray>[<gold>PluginBase</gold>]</gray> "
+prefix: "<gray>[<gold>AstatineCore</gold>]</gray> "
 plugin:
   enabled: "<green>Plugin enabled successfully.</green>"
   disabled: "<yellow>Plugin disabled.</yellow>"
 command:
-  info: "<aqua>PluginBase</aqua> <gray>version</gray> <white>{version}</white>"
+  info: "<aqua>AstatineCore</aqua> <gray>version</gray> <white>{version}</white>"
   reloaded: "<green>Configuration reloaded.</green>"
   reload-failed: "<red>Configuration rejected:</red> <gray>{reason}</gray>"
   no-permission: "<red>You do not have permission to run this command.</red>"
